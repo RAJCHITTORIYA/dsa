@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Find the Winner of the Circular Game](./LeetCode/Medium/Find%20the%20Winner%20of%20the%20Circular%20Game) - *Medium*
 - [Queue Reversal](./GeeksForGeeks/Easy/Queue%20Reversal) - *Easy*
 - [Reverse First K of Queue](./GeeksForGeeks/Easy/Reverse%20First%20K%20of%20Queue) - *Easy*
 - [Daily Temperatures](./LeetCode/Medium/Daily%20Temperatures) - *Medium*
