@@ -14,10 +14,10 @@ class Solution {
         if(head == null) return null;
 
         ListNode temp = head;
-        ListNode  tempNext = head;
+        //ListNode  tempNext = head;
         while(temp != null && temp.next != null)
         {
-            tempNext = temp.next;
+            ListNode tempNext = temp.next;
 
             if(temp.val == tempNext.val)
             {
