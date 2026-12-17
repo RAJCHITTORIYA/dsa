@@ -9,7 +9,7 @@
 | **Tags** | Linked List |
 | **Link** | [View Problem](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) |
 | **Runtime** | 0 ms |
-| **Memory** | 45 MB |
+| **Memory** | 44.7 MB |
 
 ## Problem Description
 
