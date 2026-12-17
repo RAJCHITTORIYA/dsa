@@ -5,11 +5,11 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
 | **Language** | java |
-| **Solved On** | November 4, 2026 |
+| **Solved On** | December 17, 2026 |
 | **Tags** | Linked List |
 | **Link** | [View Problem](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) |
 | **Runtime** | 0 ms |
-| **Memory** | 44.9 MB |
+| **Memory** | 45 MB |
 
 ## Problem Description
 
