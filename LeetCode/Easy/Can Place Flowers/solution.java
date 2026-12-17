@@ -1,31 +1,22 @@
 class Solution {
-    public boolean canPlaceFlowers(int[] flowerbed, int k) {
-        int n = flowerbed.length;
+    public boolean canPlaceFlowers(int[] nums, int n) {
+        int len = nums.length;
+        if(n == 0) return true;
 
-        if(k == 0 ) return true;
-
-        int i = 0 ;
-       
-
-        for(i = 0 ; i<n ; i++)
+        for(int i = 0 ; i< nums.length; i++)
         {
-            if(flowerbed[i] == 0)
+            if(nums[i] == 0)
             {
-                boolean rightKhali = (  (i == n-1) || (flowerbed[i+1] == 0));
-                
-                boolean leftKhali = ( (i == 0) || (flowerbed[i-1] == 0) ); 
-
-                if(rightKhali && leftKhali)
+                boolean leftkhali = (i == 0 || nums[i-1]== 0);
+                boolean rightkhali =((i == nums.length-1) || nums[i+1] == 0);
+                if(leftkhali && rightkhali)
                 {
-                    flowerbed[i] = 1;
-                    k--;
-
-                    if(k == 0) return true;
-                }
-
-            }
+                    nums[i] = 1;
+                    n--;
+                     if(n == 0) return true;
+                }   
+            } 
         }
-        return false;      
-        
+        return false;   
     }
 }
