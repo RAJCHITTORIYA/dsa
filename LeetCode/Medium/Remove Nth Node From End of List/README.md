@@ -9,7 +9,7 @@
 | **Tags** | Linked List, Two Pointers |
 | **Link** | [View Problem](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) |
 | **Runtime** | 0 ms |
-| **Memory** | 42.8 MB |
+| **Memory** | 42.9 MB |
 
 ## Problem Description
 
