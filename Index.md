@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Preorder Traversal](./GeeksForGeeks/Easy/Preorder%20Traversal) - *Easy*
 - [Max and Min in Binary Tree](./GeeksForGeeks/Easy/Max%20and%20Min%20in%20Binary%20Tree) - *Easy*
 - [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) - *Easy*
 - [Reorder List](./LeetCode/Medium/Reorder%20List) - *Medium*
