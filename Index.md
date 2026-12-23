@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Same Tree](./LeetCode/Easy/Same%20Tree) - *Easy*
 - [Identical Trees](./GeeksForGeeks/Easy/Identical%20Trees) - *Easy*
 - [Convert to Mirror Tree](./GeeksForGeeks/Easy/Convert%20to%20Mirror%20Tree) - *Easy*
 - [Inorder Traversal](./GeeksForGeeks/Easy/Inorder%20Traversal) - *Easy*
