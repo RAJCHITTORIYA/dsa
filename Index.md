@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Identical Trees](./GeeksForGeeks/Easy/Identical%20Trees) - *Easy*
 - [Convert to Mirror Tree](./GeeksForGeeks/Easy/Convert%20to%20Mirror%20Tree) - *Easy*
 - [Inorder Traversal](./GeeksForGeeks/Easy/Inorder%20Traversal) - *Easy*
 - [Preorder Traversal](./GeeksForGeeks/Easy/Preorder%20Traversal) - *Easy*
