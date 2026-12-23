@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Path Sum](./LeetCode/Easy/Path%20Sum) - *Easy*
 - [Symmetric Tree](./LeetCode/Easy/Symmetric%20Tree) - *Easy*
 - [Symmetric Tree](./GeeksForGeeks/Easy/Symmetric%20Tree) - *Easy*
 - [Same Tree](./LeetCode/Easy/Same%20Tree) - *Easy*
