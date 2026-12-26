@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Balanced Tree Check](./GeeksForGeeks/Easy/Balanced%20Tree%20Check) - *Easy*
 - [Root to Leaf Paths](./GeeksForGeeks/Medium/Root%20to%20Leaf%20Paths) - *Medium*
 - [Path Sum](./LeetCode/Easy/Path%20Sum) - *Easy*
 - [Symmetric Tree](./LeetCode/Easy/Symmetric%20Tree) - *Easy*
