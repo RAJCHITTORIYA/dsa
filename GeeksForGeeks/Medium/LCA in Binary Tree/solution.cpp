@@ -11,6 +11,32 @@ class Node {
 }
 }*/
 
+// class Solution {
+//     Node lca(Node root, int p, int q) {
+        
+//         if(root == null) return null;
+        
+//         if(root.data == p || root.data == q) return root;
+        
+//         boolean pLiesInLeft = exists(root.left , p);
+//         boolean qLiesInLeft = exists(root.left , q);
+        
+//         if(pLiesInLeft &&  qLiesInLeft ) return lca(root.left , p, q);
+//         else if(!pLiesInLeft &&  !qLiesInLeft ) return lca(root.right , p, q);
+//         else return root;
+
+//     }
+    
+//     private boolean exists(Node root , int val){
+        
+//         if(root == null) return false;
+//         if(root.data == val) return true;
+//         return exists(root.left , val) || exists(root.right,val);
+//     }
+// }
+
+
+
 class Solution {
     Node lca(Node root, int p, int q) {
         
@@ -18,25 +44,13 @@ class Solution {
         
         if(root.data == p || root.data == q) return root;
         
-        boolean pLiesInLeft = exists(root.left , p);
-        boolean qLiesInLeft = exists(root.left , q);
-        
-        if(pLiesInLeft &&  qLiesInLeft ) return lca(root.left , p, q);
-        else if(!pLiesInLeft &&  !qLiesInLeft ) return lca(root.right , p, q);
-        else return root;
-        
-        
-        // if(pLiesInLeft  &&   qLiesInRight )  return root;
-        // if(!pLiesInLeft  &&   !qLiesInRight)  return root;
-        // if(pLiesInLeft &&  !qLiesInRight ) return lca(root.left , p, q);
+        Node l = lca(root.left,p,q);
+        Node r = lca(root.right,p,q);
+        if(l != null && r!= null) return root;
+        return (l == null) ? r : l;
     }
-    
-    private boolean exists(Node root , int val){
-        
-        if(root == null) return false;
-        if(root.data == val) return true;
-        return exists(root.left , val) || exists(root.right,val);
-    }
-    
-    
 }
+
+
+
+
