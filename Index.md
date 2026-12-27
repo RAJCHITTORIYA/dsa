@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Left View of Binary Tree](./GeeksForGeeks/Easy/Left%20View%20of%20Binary%20Tree) - *Easy*
 - [Binary Tree Right Side View](./LeetCode/Medium/Binary%20Tree%20Right%20Side%20View) - *Medium*
 - [Right View of Binary Tree](./GeeksForGeeks/Easy/Right%20View%20of%20Binary%20Tree) - *Easy*
 - [Diameter of Binary Tree](./GeeksForGeeks/Medium/Diameter%20of%20Binary%20Tree) - *Medium*
