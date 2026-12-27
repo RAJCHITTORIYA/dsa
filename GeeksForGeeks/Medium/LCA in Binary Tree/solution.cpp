@@ -1,0 +1,42 @@
+/* Structure of binary tree node
+class Node {
+    int data;
+    Node left;
+    Node right;
+
+    Node(int val) {
+        this.data = val;
+        left = right = null;
+    }
+}
+}*/
+
+class Solution {
+    Node lca(Node root, int p, int q) {
+        
+        if(root == null) return null;
+        
+        if(root.data == p || root.data == q) return root;
+        
+        boolean pLiesInLeft = exists(root.left , p);
+        boolean qLiesInLeft = exists(root.left , q);
+        
+        if(pLiesInLeft &&  qLiesInLeft ) return lca(root.left , p, q);
+        else if(!pLiesInLeft &&  !qLiesInLeft ) return lca(root.right , p, q);
+        else return root;
+        
+        
+        // if(pLiesInLeft  &&   qLiesInRight )  return root;
+        // if(!pLiesInLeft  &&   !qLiesInRight)  return root;
+        // if(pLiesInLeft &&  !qLiesInRight ) return lca(root.left , p, q);
+    }
+    
+    private boolean exists(Node root , int val){
+        
+        if(root == null) return false;
+        if(root.data == val) return true;
+        return exists(root.left , val) || exists(root.right,val);
+    }
+    
+    
+}
