@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Flatten Binary Tree to Linked List](./GeeksForGeeks/Medium/Flatten%20Binary%20Tree%20to%20Linked%20List) - *Medium*
 - [Minimum Distance Between BST Nodes](./LeetCode/Easy/Minimum%20Distance%20Between%20BST%20Nodes) - *Easy*
 - [Min Distance Between Two in Binary Tree](./GeeksForGeeks/Hard/Min%20Distance%20Between%20Two%20in%20Binary%20Tree) - *Hard*
 - [Lowest Common Ancestor of a Binary Tree](./LeetCode/Medium/Lowest%20Common%20Ancestor%20of%20a%20Binary%20Tree) - *Medium*
