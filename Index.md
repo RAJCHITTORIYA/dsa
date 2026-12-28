@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Min Distance Between Two in Binary Tree](./GeeksForGeeks/Hard/Min%20Distance%20Between%20Two%20in%20Binary%20Tree) - *Hard*
 - [Lowest Common Ancestor of a Binary Tree](./LeetCode/Medium/Lowest%20Common%20Ancestor%20of%20a%20Binary%20Tree) - *Medium*
 - [LCA in Binary Tree](./GeeksForGeeks/Medium/LCA%20in%20Binary%20Tree) - *Medium*
 - [Left View of Binary Tree](./GeeksForGeeks/Easy/Left%20View%20of%20Binary%20Tree) - *Easy*
