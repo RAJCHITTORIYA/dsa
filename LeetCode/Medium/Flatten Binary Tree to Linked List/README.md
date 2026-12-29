@@ -5,10 +5,10 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Medium |
 | **Language** | java |
-| **Solved On** | December 28, 2026 |
+| **Solved On** | December 29, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) |
 | **Runtime** | 1 ms |
-| **Memory** | 43.5 MB |
+| **Memory** | 43.7 MB |
 
 ## Problem Description
 
